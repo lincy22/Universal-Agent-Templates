@@ -16,8 +16,7 @@ A beginner-friendly repository to learn **Go (Golang)**, a fast, simple, and eff
 - Built-in concurrency support
 - Automatic garbage collection
 - Strong standard library
-- Cross-platform development
-- Open-source and community-supported
+
 ## Prerequisites
 
 - Basic programming knowledge (recommended)
