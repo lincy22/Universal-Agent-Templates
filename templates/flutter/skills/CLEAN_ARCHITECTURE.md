@@ -8,6 +8,7 @@ Architectural standards, directory structure, dependency rules, and implementati
 ## Directory & Folder Structure
 
 Structure applications by **Feature-First**, isolating **Domain**, **Data**, and **Presentation** within each feature:
+Structure applications by **Feature-First**, isolating **Domain**, **Data**, and **Presentation** within each feature:
 
 ```text
 lib/
