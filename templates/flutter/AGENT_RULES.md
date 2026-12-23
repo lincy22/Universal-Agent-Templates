@@ -5,7 +5,7 @@
 2. **Immutability:** Mark all Widget classes as `const` where possible. Prefer `freezed` or immutable data classes for models.
 3. **State Management:** Enforce single state management strategy (e.g. Bloc, Riverpod, or Provider). Do not mix multiple frameworks.
 4. **Error Handling:** Use explicit Result/Either types or domain exceptions. Never silently ignore errors or leave empty `catch` blocks.
-
+4. **Error Handling:** Use explicit Result/Either types or domain exceptions. Never silently ignore errors or leave empty `catch` blocks.
 ## Directory Structure
 ```text
 lib/
