@@ -19,7 +19,7 @@ lib/
 │   ├── usecase/
 │   │   └── usecase.dart             # Base UseCase contract
 │   ├── utils/
-│   │   └── result.dart              # Functional Result / Either pattern
+│   │   └── result.dart              # Functional Result 
 │   └── network/
 ├── features/
 │   └── <feature_name>/
