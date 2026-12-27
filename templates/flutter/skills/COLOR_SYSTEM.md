@@ -2,6 +2,7 @@
 
 ## Overview
 Guidelines and best practices for managing colors, light/dark themes, accessibility, and dynamic styling in Flutter applications.
+Guidelines and best practices for managing colors, light/dark themes, accessibility, and dynamic styling in Flutter applications.
 
 ---
 
